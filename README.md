@@ -11,7 +11,7 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF5722?style=for-the-badge&logoColor=white)](https://hassan-portfolio-virid.vercel.app/)
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.hassanakhtar107@gmail.com)
-[![LINKEDIN](https://img.shields.io/badge/linkedin-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=2E9EF7)](https://www.linkedin.com/in/muhammad-hassanakhtar/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassanakhtar/)
 
 <!-- <p align="left">
   <img src="https://komarev.com/ghpvc/?username=HassanAkhtar107&label=Profile%20views&color=0e75b6&style=flat" alt="HassanAkhtar107" />

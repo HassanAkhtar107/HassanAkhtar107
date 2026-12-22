@@ -13,9 +13,9 @@
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.hassanakhtar107@gmail.com)
 [![Phone](https://img.shields.io/badge/+92_3034400107-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+923034400107)
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://komarev.com/ghpvc/?username=HassanAkhtar107&label=Profile%20views&color=0e75b6&style=flat" alt="HassanAkhtar107" />
-</p>
+</p> -->
 </div>
 
 ---
@@ -24,8 +24,8 @@
 
 Full-Stack Developer experienced in building web and mobile applications using **React Native**, **React**, **Next.js**, and **Django**. Skilled in developing application features, integrating REST APIs, and working with databases to deliver reliable, user-friendly solutions.
 
-- **Current focus:** Full-stack web & mobile development, REST API integration, Agentic AI, RAG & LLM workflows.
-- **Location / Contact:** [m.hassanakhtar107@gmail.com](mailto:m.hassanakhtar107@gmail.com) · [Portfolio](https://hassan-portfolio-virid.vercel.app/) · +92 3034400107
+- **Current focus:** Full-stack web & mobile development (React Native, React, Next.js, Django), REST API & database architecture, and Agentic AI, RAG & LLM workflows.
+- **Interests:** End-to-end product engineering, real-time systems (WebSockets & Webhooks), AI-powered applications, and modern AI development tooling.
 
 ---
 
@@ -128,10 +128,4 @@ Created a **React Native** app enabling farmers to visualize farm layouts with *
   <img alt="Docker & CI/CD" src="https://img.shields.io/badge/Docker_%26_CI%2FCD-0D0D0D?style=for-the-badge&logo=docker&logoColor=2496ED" />
   <img alt="WebSockets & Webhooks" src="https://img.shields.io/badge/WebSockets_%26_Webhooks-0D0D0D?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic_AI-0D0D0D?style=for-the-badge&logo=LangChain&logoColor=A855F7" />
-</p>
-
----
-
-<p align="center">
-  <img alt="Divider" src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-black%20%26%20red-DA1E37?style=for-the-badge&labelColor=0D0D0D" />
 </p>
